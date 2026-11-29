@@ -1,0 +1,3 @@
+newmtl com_slide
+Kd 1 1 1
+map_Kd com_slide.jpg

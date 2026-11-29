@@ -1,0 +1,3 @@
+newmtl body_cloth_03
+Kd 1 1 1
+map_Kd body_cloth_03.png

@@ -1,0 +1,3 @@
+newmtl loc_blockpost_barrier
+Kd 1 1 1
+map_Kd loc_blockpost_barrier.png

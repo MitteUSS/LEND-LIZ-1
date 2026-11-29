@@ -1,0 +1,3 @@
+newmtl new_watchtower
+Kd 1 1 1
+map_Kd new_watchtower.jpg

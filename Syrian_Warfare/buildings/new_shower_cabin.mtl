@@ -1,0 +1,3 @@
+newmtl new_shower_cabin
+Kd 1 1 1
+map_Kd new_shower_cabin.jpg

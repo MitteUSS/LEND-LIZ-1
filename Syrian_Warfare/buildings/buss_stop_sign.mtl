@@ -1,0 +1,3 @@
+newmtl buss_stop_sign
+Kd 1 1 1
+map_Kd buss_stop_sign.jpg

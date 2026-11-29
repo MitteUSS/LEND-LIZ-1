@@ -1,0 +1,69 @@
+{
+ "SaveName": "",
+ "GameMode": "",
+ "Date": "",
+ "Gravity": 0.5,
+ "PlayArea": 0.5,
+ "GameType": "",
+ "GameComplexity": "",
+ "Tags": [],
+ "Table": "",
+ "Sky": "",
+ "Note": "",
+ "Rules": "",
+ "TabStates": {},
+ "ObjectStates": [
+  {
+   "GUID": "728a6f",
+   "Name": "Custom_Model",
+   "Transform": {
+    "posX": 0,
+    "posY": 1.0,
+    "posZ": 0,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 0.68,
+    "scaleY": 0.68,
+    "scaleZ": 0.68
+   },
+   "Nickname": "new_palmira_ruins_column_part_d",
+   "Description": "Syrian Warfare, руины пальмиры, коллайдер: convex",
+   "GMNotes": "",
+   "ColorDiffuse": {
+    "r": 1,
+    "g": 1,
+    "b": 1
+   },
+   "Locked": false,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": true,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "CustomMesh": {
+    "MeshURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ-1/main/Syrian_Warfare/buildings/new_palmira_ruins_column_part_d.obj",
+    "DiffuseURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ-1/main/Syrian_Warfare/buildings/new_palmira_ruins_column_part_d.jpg",
+    "NormalURL": "",
+    "ColliderURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ-1/main/Syrian_Warfare/buildings/new_palmira_ruins_column_part_d_collider.obj",
+    "Convex": true,
+    "MaterialIndex": 0,
+    "TypeIndex": 0,
+    "CastShadows": true
+   },
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": ""
+  }
+ ],
+ "XmlUI": "",
+ "LuaScript": "",
+ "LuaScriptState": "",
+ "VersionNumber": ""
+}

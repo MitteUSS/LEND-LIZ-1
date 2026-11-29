@@ -1,0 +1,3 @@
+newmtl new_recycle_container_notop
+Kd 1 1 1
+map_Kd new_recycle_container_notop.jpg

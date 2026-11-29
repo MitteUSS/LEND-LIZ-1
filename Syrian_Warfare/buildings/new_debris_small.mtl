@@ -1,0 +1,3 @@
+newmtl new_debris_small
+Kd 1 1 1
+map_Kd new_debris_small.jpg

@@ -1,0 +1,3 @@
+newmtl new_concreate_pipe
+Kd 1 1 1
+map_Kd new_concreate_pipe.jpg

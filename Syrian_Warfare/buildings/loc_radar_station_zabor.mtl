@@ -1,0 +1,3 @@
+newmtl loc_radar_station_zabor
+Kd 1 1 1
+map_Kd loc_radar_station_zabor.png

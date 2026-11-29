@@ -1,0 +1,3 @@
+newmtl new_Container
+Kd 1 1 1
+map_Kd new_Container.jpg

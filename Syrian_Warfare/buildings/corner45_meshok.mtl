@@ -1,0 +1,3 @@
+newmtl corner45_meshok
+Kd 1 1 1
+map_Kd corner45_meshok.jpg

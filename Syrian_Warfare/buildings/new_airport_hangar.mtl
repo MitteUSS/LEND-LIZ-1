@@ -1,0 +1,3 @@
+newmtl new_airport_hangar
+Kd 1 1 1
+map_Kd new_airport_hangar.jpg
