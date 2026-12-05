@@ -1,0 +1,3 @@
+newmtl bmp_3_armored
+Kd 1 1 1
+map_Kd ../vehicles/bmp_3_armored.jpg

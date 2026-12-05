@@ -1,0 +1,3 @@
+newmtl brem1
+Kd 1 1 1
+map_Kd ../vehicles/brem1.jpg
