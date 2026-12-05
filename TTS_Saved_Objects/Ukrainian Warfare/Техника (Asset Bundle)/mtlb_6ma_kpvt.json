@@ -48,7 +48,7 @@
    "HideWhenFaceDown": false,
    "Hands": false,
    "CustomAssetbundle": {
-    "AssetbundleURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ-1/main/Ukrainian_Warfare/bundles/mtlb_6ma_kpvt.unity3d",
+    "AssetbundleURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ-1/main/Ukrainian_Warfare/bundles_hq/mtlb_6ma_kpvt_hq.unity3d",
     "AssetbundleSecondaryURL": "",
     "MaterialIndex": 0,
     "TypeIndex": 0,
