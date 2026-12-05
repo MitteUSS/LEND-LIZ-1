@@ -48,7 +48,7 @@
    "HideWhenFaceDown": false,
    "Hands": false,
    "CustomMesh": {
-    "MeshURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ-1/main/Ukrainian_Warfare/vehicles/m113_as4.obj",
+    "MeshURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ-1/main/Ukrainian_Warfare/vehicles_20k/m113_as4_20k.obj",
     "DiffuseURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ-1/main/Ukrainian_Warfare/vehicles/m113_as4.jpg",
     "NormalURL": "",
     "ColliderURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ-1/main/Ukrainian_Warfare/vehicles/m113_as4_collider.obj",

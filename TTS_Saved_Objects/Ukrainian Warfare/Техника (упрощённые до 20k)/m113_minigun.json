@@ -14,7 +14,7 @@
  "TabStates": {},
  "ObjectStates": [
   {
-   "GUID": "a9964a",
+   "GUID": "012d0e",
    "Name": "Custom_Model",
    "Transform": {
     "posX": 0,
@@ -27,8 +27,8 @@
     "scaleY": 0.68,
     "scaleZ": 0.68
    },
-   "Nickname": "M113 (MK19)",
-   "Description": "Ukrainian Warfare: Gostomel Heroes, m113_mk19",
+   "Nickname": "M113 (миниган)",
+   "Description": "Ukrainian Warfare: Gostomel Heroes, m113_minigun",
    "GMNotes": "",
    "ColorDiffuse": {
     "r": 1,
@@ -48,10 +48,10 @@
    "HideWhenFaceDown": false,
    "Hands": false,
    "CustomMesh": {
-    "MeshURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ-1/main/Ukrainian_Warfare/vehicles/m113_mk19.obj",
-    "DiffuseURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ-1/main/Ukrainian_Warfare/vehicles/m113_mk19.jpg",
+    "MeshURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ-1/main/Ukrainian_Warfare/vehicles_20k/m113_minigun_20k.obj",
+    "DiffuseURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ-1/main/Ukrainian_Warfare/vehicles/m113_minigun.jpg",
     "NormalURL": "",
-    "ColliderURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ-1/main/Ukrainian_Warfare/vehicles/m113_mk19_collider.obj",
+    "ColliderURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ-1/main/Ukrainian_Warfare/vehicles/m113_minigun_collider.obj",
     "Convex": true,
     "MaterialIndex": 0,
     "TypeIndex": 0,

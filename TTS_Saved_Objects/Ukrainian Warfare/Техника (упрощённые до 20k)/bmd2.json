@@ -49,7 +49,7 @@
    "Hands": false,
    "CustomMesh": {
     "MeshURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ-1/main/Ukrainian_Warfare/vehicles_20k/bmd2_20k.obj",
-    "DiffuseURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ-1/main/Ukrainian_Warfare/vehicles/bmd2.jpg",
+    "DiffuseURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ-1/main/Ukrainian_Warfare/vehicles_20k/bmd2_20k.jpg",
     "NormalURL": "",
     "ColliderURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ-1/main/Ukrainian_Warfare/vehicles/bmd2_collider.obj",
     "Convex": true,

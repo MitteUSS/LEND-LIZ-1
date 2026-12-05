@@ -1,0 +1,3 @@
+newmtl stryker_minigun
+Kd 1 1 1
+map_Kd ../vehicles/stryker_minigun.jpg

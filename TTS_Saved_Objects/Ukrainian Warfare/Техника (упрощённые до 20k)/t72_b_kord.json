@@ -49,7 +49,7 @@
    "Hands": false,
    "CustomMesh": {
     "MeshURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ-1/main/Ukrainian_Warfare/vehicles_20k/t72_b_kord_20k.obj",
-    "DiffuseURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ-1/main/Ukrainian_Warfare/vehicles/t72_b_kord.jpg",
+    "DiffuseURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ-1/main/Ukrainian_Warfare/vehicles_20k/t72_b_kord_20k.jpg",
     "NormalURL": "",
     "ColliderURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ-1/main/Ukrainian_Warfare/vehicles/t72_b_kord_collider.obj",
     "Convex": true,

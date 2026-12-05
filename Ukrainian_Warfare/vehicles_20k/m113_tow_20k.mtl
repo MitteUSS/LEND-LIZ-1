@@ -1,0 +1,3 @@
+newmtl m113_tow
+Kd 1 1 1
+map_Kd ../vehicles/m113_tow.jpg

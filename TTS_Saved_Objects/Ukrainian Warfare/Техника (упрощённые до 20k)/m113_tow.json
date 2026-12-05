@@ -14,7 +14,7 @@
  "TabStates": {},
  "ObjectStates": [
   {
-   "GUID": "1ba119",
+   "GUID": "15c1d2",
    "Name": "Custom_Model",
    "Transform": {
     "posX": 0,
@@ -27,8 +27,8 @@
     "scaleY": 0.68,
     "scaleZ": 0.68
    },
-   "Nickname": "Страйкер (миниган)",
-   "Description": "Ukrainian Warfare: Gostomel Heroes, stryker_minigun",
+   "Nickname": "M113 (TOW)",
+   "Description": "Ukrainian Warfare: Gostomel Heroes, m113_tow",
    "GMNotes": "",
    "ColorDiffuse": {
     "r": 1,
@@ -48,10 +48,10 @@
    "HideWhenFaceDown": false,
    "Hands": false,
    "CustomMesh": {
-    "MeshURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ-1/main/Ukrainian_Warfare/vehicles/stryker_minigun.obj",
-    "DiffuseURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ-1/main/Ukrainian_Warfare/vehicles/stryker_minigun.jpg",
+    "MeshURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ-1/main/Ukrainian_Warfare/vehicles_20k/m113_tow_20k.obj",
+    "DiffuseURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ-1/main/Ukrainian_Warfare/vehicles/m113_tow.jpg",
     "NormalURL": "",
-    "ColliderURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ-1/main/Ukrainian_Warfare/vehicles/stryker_minigun_collider.obj",
+    "ColliderURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ-1/main/Ukrainian_Warfare/vehicles/m113_tow_collider.obj",
     "Convex": true,
     "MaterialIndex": 0,
     "TypeIndex": 0,
