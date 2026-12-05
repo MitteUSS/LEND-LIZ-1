@@ -1,0 +1,3 @@
+newmtl bmd_4d
+Kd 1 1 1
+map_Kd bmd_4d.jpg

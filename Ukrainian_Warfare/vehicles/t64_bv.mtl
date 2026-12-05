@@ -1,0 +1,3 @@
+newmtl t64_bv
+Kd 1 1 1
+map_Kd t64_bv.jpg

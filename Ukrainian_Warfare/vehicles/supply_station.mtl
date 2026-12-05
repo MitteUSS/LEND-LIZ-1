@@ -1,0 +1,3 @@
+newmtl supply_station
+Kd 1 1 1
+map_Kd supply_station.jpg

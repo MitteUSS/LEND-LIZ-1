@@ -1,0 +1,3 @@
+newmtl btr_d_kord
+Kd 1 1 1
+map_Kd btr_d_kord.jpg

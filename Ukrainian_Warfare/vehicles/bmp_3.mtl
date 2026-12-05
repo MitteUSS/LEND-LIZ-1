@@ -1,0 +1,3 @@
+newmtl bmp_3
+Kd 1 1 1
+map_Kd bmp_3.jpg

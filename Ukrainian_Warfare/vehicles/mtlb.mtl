@@ -1,0 +1,3 @@
+newmtl mtlb
+Kd 1 1 1
+map_Kd mtlb.jpg
